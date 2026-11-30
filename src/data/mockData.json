@@ -1,0 +1,697 @@
+{
+  "studentProfile": {
+    "name": "Rara",
+    "initials": "RA",
+    "className": "XI IPA 2",
+    "school": "SMA Nusantara",
+    "weeklyPoints": 940,
+    "weeklyGrowthPercent": 20,
+    "classRank": 2,
+    "classTotalStudents": 32,
+    "accuracy": 78,
+    "streakDays": 4
+  },
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "ASALink Arena Live!",
+      "message": "Bu Sari membuka room 482 913 untuk Speed Clash Matematika · Bab 3.",
+      "timeAgo": "Baru saja",
+      "unread": true
+    },
+    {
+      "id": "notif-2",
+      "title": "Rekor Beruntun 4 Hari",
+      "message": "Pertahankan latihanmu hari ini untuk membuka lencana Pelajar Konsisten.",
+      "timeAgo": "2 jam lalu",
+      "unread": true
+    },
+    {
+      "id": "notif-3",
+      "title": "Peringkat Kelas Naik",
+      "message": "Kamu naik ke peringkat #2 di kelas XI IPA 2 minggu ini.",
+      "timeAgo": "Kemarin",
+      "unread": false
+    }
+  ],
+  "arenaRooms": [
+    {
+      "code": "482913",
+      "title": "Speed Clash Matematika · Bab 3",
+      "chapterId": "mat-bab-3",
+      "teacherName": "Bu Sari",
+      "joinedCount": 18,
+      "isLive": true
+    },
+    {
+      "code": "719204",
+      "title": "Duel Biologi · Sistem Gerak",
+      "chapterId": "bio-bab-2",
+      "teacherName": "Pak Hendra",
+      "joinedCount": 24,
+      "isLive": true
+    }
+  ],
+  "classmates": [
+    {
+      "id": "stu-1",
+      "name": "Bagas Pratama",
+      "initials": "BP",
+      "className": "XI IPA 2",
+      "points": 985,
+      "streak": 5,
+      "accuracy": 86,
+      "avatarColor": "#2563EB"
+    },
+    {
+      "id": "stu-2",
+      "name": "Nadia Kusuma",
+      "initials": "NK",
+      "className": "XI IPA 2",
+      "points": 890,
+      "streak": 3,
+      "accuracy": 80,
+      "avatarColor": "#8B5CF6"
+    },
+    {
+      "id": "stu-3",
+      "name": "Dimas Saputra",
+      "initials": "DS",
+      "className": "XI IPA 2",
+      "points": 840,
+      "streak": 2,
+      "accuracy": 75,
+      "avatarColor": "#0EA5E9"
+    },
+    {
+      "id": "stu-4",
+      "name": "Aulia Rahma",
+      "initials": "AR",
+      "className": "XI IPA 2",
+      "points": 790,
+      "streak": 2,
+      "accuracy": 74,
+      "avatarColor": "#EC4899"
+    },
+    {
+      "id": "stu-5",
+      "name": "Fajar Nugroho",
+      "initials": "FN",
+      "className": "XI IPA 2",
+      "points": 730,
+      "streak": 1,
+      "accuracy": 70,
+      "avatarColor": "#F97316"
+    },
+    {
+      "id": "stu-6",
+      "name": "Sinta Dewi",
+      "initials": "SD",
+      "className": "XI IPA 2",
+      "points": 680,
+      "streak": 1,
+      "accuracy": 68,
+      "avatarColor": "#10B981"
+    },
+    {
+      "id": "stu-7",
+      "name": "Reza Mahendra",
+      "initials": "RM",
+      "className": "XI IPA 2",
+      "points": 610,
+      "streak": 0,
+      "accuracy": 62,
+      "avatarColor": "#6366F1"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "mat-bab-3",
+      "subject": "Matematika",
+      "chapterBadge": "Bab 3",
+      "title": "Barisan dan deret",
+      "totalQuestions": 10,
+      "completedQuestions": 6,
+      "statusLabel": "lanjutkan 6/10",
+      "difficulty": "Menengah",
+      "questions": [
+        {
+          "id": "mat-3-q1",
+          "prompt": "Diketahui barisan aritmetika 5, 9, 13, 17, ... Suku ke-8 barisan tersebut adalah?",
+          "options": [
+            { "key": "A", "label": "29" },
+            { "key": "B", "label": "33" },
+            { "key": "C", "label": "37" },
+            { "key": "D", "label": "31" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "Suku pertama a = 5 dan beda b = 9 - 5 = 4. Maka U8 = a + 7b = 5 + 7(4) = 5 + 28 = 33."
+        },
+        {
+          "id": "mat-3-q2",
+          "prompt": "Rasio dari barisan geometri 3, 6, 12, 24, ... adalah?",
+          "options": [
+            { "key": "A", "label": "2" },
+            { "key": "B", "label": "3" },
+            { "key": "C", "label": "4" },
+            { "key": "D", "label": "6" }
+          ],
+          "correctKey": "A",
+          "timeLimitSec": 15,
+          "explanation": "Rasio barisan geometri diperoleh dari r = U2 / U1 = 6 / 3 = 2."
+        },
+        {
+          "id": "mat-3-q3",
+          "prompt": "Jumlah 10 suku pertama deret 2 + 4 + 6 + ... adalah?",
+          "options": [
+            { "key": "A", "label": "100" },
+            { "key": "B", "label": "110" },
+            { "key": "C", "label": "120" },
+            { "key": "D", "label": "90" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "S10 = 10/2 × (2 × 2 + 9 × 2) = 5 × (4 + 18) = 5 × 22 = 110."
+        },
+        {
+          "id": "mat-3-q4",
+          "prompt": "Suku ke-5 dari barisan geometri dengan a = 2 dan rasio r = 3 adalah?",
+          "options": [
+            { "key": "A", "label": "54" },
+            { "key": "B", "label": "108" },
+            { "key": "C", "label": "162" },
+            { "key": "D", "label": "486" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 18,
+          "explanation": "Un = a × r^(n-1). Untuk n = 5: U5 = 2 × 3^4 = 2 × 81 = 162."
+        },
+        {
+          "id": "mat-3-q5",
+          "prompt": "Suatu barisan aritmetika memiliki U3 = 11 dan U7 = 23. Beda barisan itu adalah?",
+          "options": [
+            { "key": "A", "label": "2" },
+            { "key": "B", "label": "3" },
+            { "key": "C", "label": "4" },
+            { "key": "D", "label": "5" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 20,
+          "explanation": "b = (U7 - U3) / (7 - 3) = (23 - 11) / 4 = 12 / 4 = 3."
+        },
+        {
+          "id": "mat-3-q6",
+          "prompt": "Jumlah deret geometri tak hingga 8 + 4 + 2 + 1 + ... adalah?",
+          "options": [
+            { "key": "A", "label": "12" },
+            { "key": "B", "label": "14" },
+            { "key": "C", "label": "16" },
+            { "key": "D", "label": "20" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 18,
+          "explanation": "Dengan a = 8 dan r = 4/8 = 1/2, maka S∞ = a / (1 - r) = 8 / (1 - 1/2) = 8 / (1/2) = 16."
+        },
+        {
+          "id": "mat-3-q7",
+          "prompt": "Jika x, 12, 18 merupakan tiga suku berurutan barisan aritmetika, nilai x adalah?",
+          "options": [
+            { "key": "A", "label": "4" },
+            { "key": "B", "label": "6" },
+            { "key": "C", "label": "8" },
+            { "key": "D", "label": "9" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "Beda b = 18 - 12 = 6. Maka x = 12 - b = 12 - 6 = 6."
+        },
+        {
+          "id": "mat-3-q8",
+          "prompt": "Jumlah 5 suku pertama deret geometri 1 + 2 + 4 + 8 + ... adalah?",
+          "options": [
+            { "key": "A", "label": "30" },
+            { "key": "B", "label": "31" },
+            { "key": "C", "label": "32" },
+            { "key": "D", "label": "63" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "S5 = a(r^5 - 1) / (r - 1) = 1(2^5 - 1) / (2 - 1) = 32 - 1 = 31."
+        },
+        {
+          "id": "mat-3-q9",
+          "prompt": "Sebuah gedung pertunjukan memiliki 12 kursi di baris pertama, lalu bertambah 3 kursi tiap baris di belakangnya. Banyak kursi pada baris ke-6 adalah?",
+          "options": [
+            { "key": "A", "label": "24" },
+            { "key": "B", "label": "27" },
+            { "key": "C", "label": "30" },
+            { "key": "D", "label": "21" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 20,
+          "explanation": "U6 = a + 5b = 12 + 5(3) = 12 + 15 = 27 kursi."
+        },
+        {
+          "id": "mat-3-q10",
+          "prompt": "Diketahui rumus suku ke-n suatu barisan adalah Un = 3n - 2. Nilai U12 - U4 adalah?",
+          "options": [
+            { "key": "A", "label": "20" },
+            { "key": "B", "label": "22" },
+            { "key": "C", "label": "24" },
+            { "key": "D", "label": "26" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 18,
+          "explanation": "U12 = 3(12) - 2 = 34 dan U4 = 3(4) - 2 = 10. Selisihnya = 34 - 10 = 24."
+        }
+      ]
+    },
+    {
+      "id": "bio-bab-2",
+      "subject": "Biologi",
+      "chapterBadge": "Bab 2",
+      "title": "Sistem gerak manusia",
+      "totalQuestions": 10,
+      "completedQuestions": 0,
+      "statusLabel": "baru",
+      "difficulty": "Dasar",
+      "questions": [
+        {
+          "id": "bio-2-q1",
+          "prompt": "Sendi yang memungkinkan gerakan ke segala arah seperti pada pangkal lengan atas dan gelang bahu adalah?",
+          "options": [
+            { "key": "A", "label": "Sendi engsel" },
+            { "key": "B", "label": "Sendi peluru" },
+            { "key": "C", "label": "Sendi putar" },
+            { "key": "D", "label": "Sendi pelana" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "Sendi peluru menghubungkan tulang berbentuk bonggol dengan mangkuk sendi sehingga mampu bergerak ke segala arah, contohnya sendi bahu dan pinggul."
+        },
+        {
+          "id": "bio-2-q2",
+          "prompt": "Protein kontraktil utama penyusun filamen tebal pada sarkomer otot rangka adalah?",
+          "options": [
+            { "key": "A", "label": "Aktin" },
+            { "key": "B", "label": "Miosin" },
+            { "key": "C", "label": "Troponin" },
+            { "key": "D", "label": "Kolagen" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "Filamen tebal pada sarkomer tersusun dari protein miosin, sedangkan filamen tipis tersusun dari aktin, tropomiosin, dan troponin."
+        },
+        {
+          "id": "bio-2-q3",
+          "prompt": "Gerakan meluruskan lengan bawah pada siku melibatkan kontraksi otot?",
+          "options": [
+            { "key": "A", "label": "Bisep" },
+            { "key": "B", "label": "Trisep" },
+            { "key": "C", "label": "Deltoid" },
+            { "key": "D", "label": "Pronator" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "Otot bisep dan trisep bekerja secara antagonis. Saat meluruskan lengan (ekstensi), otot trisep berkontraksi sedangkan bisep berelaksasi."
+        },
+        {
+          "id": "bio-2-q4",
+          "prompt": "Ion yang dilepaskan retikulum sarkoplasma untuk memicu kontraksi otot adalah?",
+          "options": [
+            { "key": "A", "label": "Ion Natrium (Na+)" },
+            { "key": "B", "label": "Ion Kalium (K+)" },
+            { "key": "C", "label": "Ion Kalsium (Ca2+)" },
+            { "key": "D", "label": "Ion Magnesium (Mg2+)" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 18,
+          "explanation": "Ion Ca2+ berikatan dengan troponin sehingga membuka sisi aktif aktin agar kepala miosin dapat menempel dan menarik aktin."
+        },
+        {
+          "id": "bio-2-q5",
+          "prompt": "Kelainan tulang belakang yang melengkung ke samping membentuk huruf S atau C disebut?",
+          "options": [
+            { "key": "A", "label": "Kifosis" },
+            { "key": "B", "label": "Lordosis" },
+            { "key": "C", "label": "Skoliosis" },
+            { "key": "D", "label": "Osteoporosis" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 16,
+          "explanation": "Skoliosis adalah kelainan lengkung tulang belakang ke arah lateral (samping). Kifosis melengkung ke belakang (bungkuk) dan lordosis ke depan."
+        },
+        {
+          "id": "bio-2-q6",
+          "prompt": "Tulang-tulang berikut yang termasuk ke dalam rangka aksial adalah?",
+          "options": [
+            { "key": "A", "label": "Tulang paha (femur)" },
+            { "key": "B", "label": "Tulang dada (sternum)" },
+            { "key": "C", "label": "Tulang belikat (skapula)" },
+            { "key": "D", "label": "Tulang pengumpil (radius)" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "Rangka aksial meliputi tengkorak, tulang belakang, tulang rusuk, dan tulang dada (sternum). Pilihan lain termasuk rangka apendikular."
+        },
+        {
+          "id": "bio-2-q7",
+          "prompt": "Jenis otot yang bekerja secara tidak sadar, berbentuk gelendong, dan berinti satu di tengah adalah?",
+          "options": [
+            { "key": "A", "label": "Otot lurik" },
+            { "key": "B", "label": "Otot polos" },
+            { "key": "C", "label": "Otot jantung" },
+            { "key": "D", "label": "Otot rangka" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "Otot polos berbentuk gelendong dengan satu inti di tengah, tidak berlurik, dan bekerja secara involunter (tidak sadar) pada organ dalam."
+        },
+        {
+          "id": "bio-2-q8",
+          "prompt": "Proses pengerasan tulang rawan menjadi tulang keras disebut?",
+          "options": [
+            { "key": "A", "label": "Osifikasi" },
+            { "key": "B", "label": "Artikulasi" },
+            { "key": "C", "label": "Resorpsi" },
+            { "key": "D", "label": "Kalsifikasi pasif" }
+          ],
+          "correctKey": "A",
+          "timeLimitSec": 16,
+          "explanation": "Osifikasi adalah proses pembentukan tulang keras dari matriks tulang rawan oleh sel osteoblas yang menyekresikan matriks mineral."
+        },
+        {
+          "id": "bio-2-q9",
+          "prompt": "Hubungan antar tulang tengkorak yang tidak memungkinkan adanya gerakan disebut?",
+          "options": [
+            { "key": "A", "label": "Amfiartrosis" },
+            { "key": "B", "label": "Diartrosis" },
+            { "key": "C", "label": "Sinartrosis" },
+            { "key": "D", "label": "Simfisis" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 18,
+          "explanation": "Sinartrosis (sendi mati), seperti sutura pada tulang tengkorak, dihubungkan jaringan ikat padat sehingga tidak dapat digerakkan."
+        },
+        {
+          "id": "bio-2-q10",
+          "prompt": "Penumpukan asam laktat pada otot setelah aktivitas berat tanpa oksigen cukup menyebabkan?",
+          "options": [
+            { "key": "A", "label": "Hipertrofi otot" },
+            { "key": "B", "label": "Kelelahan dan kram otot" },
+            { "key": "C", "label": "Atrofi otot" },
+            { "key": "D", "label": "Tetanus" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 18,
+          "explanation": "Respirasi anaerob saat olahraga intens menghasilkan asam laktat yang menumpuk di serabut otot, memicu rasa pegal, lelah, dan kram."
+        }
+      ]
+    },
+    {
+      "id": "mat-bab-1",
+      "subject": "Matematika",
+      "chapterBadge": "Bab 1",
+      "title": "Eksponen & logaritma",
+      "totalQuestions": 10,
+      "completedQuestions": 10,
+      "statusLabel": "selesai 10/10",
+      "difficulty": "Dasar",
+      "questions": [
+        {
+          "id": "mat-1-q1",
+          "prompt": "Nilai dari 2^5 × 2^3 / 2^4 adalah?",
+          "options": [
+            { "key": "A", "label": "8" },
+            { "key": "B", "label": "16" },
+            { "key": "C", "label": "32" },
+            { "key": "D", "label": "64" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "2^(5 + 3 - 4) = 2^4 = 16."
+        },
+        {
+          "id": "mat-1-q2",
+          "prompt": "Nilai dari ²log 32 adalah?",
+          "options": [
+            { "key": "A", "label": "4" },
+            { "key": "B", "label": "5" },
+            { "key": "C", "label": "6" },
+            { "key": "D", "label": "8" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 15,
+          "explanation": "Karena 2^5 = 32, maka ²log 32 = 5."
+        },
+        {
+          "id": "mat-1-q3",
+          "prompt": "Jika 3^(x-1) = 81, maka nilai x adalah?",
+          "options": [
+            { "key": "A", "label": "3" },
+            { "key": "B", "label": "4" },
+            { "key": "C", "label": "5" },
+            { "key": "D", "label": "6" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 16,
+          "explanation": "81 = 3^4, sehingga x - 1 = 4 dan diperoleh x = 5."
+        },
+        {
+          "id": "mat-1-q4",
+          "prompt": "Hasil dari ³log 9 + ³log 27 adalah?",
+          "options": [
+            { "key": "A", "label": "4" },
+            { "key": "B", "label": "5" },
+            { "key": "C", "label": "6" },
+            { "key": "D", "label": "9" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "³log 9 = 2 dan ³log 27 = 3, sehingga 2 + 3 = 5."
+        },
+        {
+          "id": "mat-1-q5",
+          "prompt": "Bentuk sederhana dari (a^3 b^2)^2 / (a^4 b) adalah?",
+          "options": [
+            { "key": "A", "label": "a^2 b^3" },
+            { "key": "B", "label": "a^2 b^2" },
+            { "key": "C", "label": "a b^3" },
+            { "key": "D", "label": "a^3 b^3" }
+          ],
+          "correctKey": "A",
+          "timeLimitSec": 18,
+          "explanation": "(a^6 b^4) / (a^4 b) = a^(6-4) b^(4-1) = a^2 b^3."
+        },
+        {
+          "id": "mat-1-q6",
+          "prompt": "Nilai dari 5^0 + 5^(-1) adalah?",
+          "options": [
+            { "key": "A", "label": "1/5" },
+            { "key": "B", "label": "6/5" },
+            { "key": "C", "label": "4/5" },
+            { "key": "D", "label": "5/6" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "5^0 = 1 dan 5^(-1) = 1/5, jadi 1 + 1/5 = 6/5."
+        },
+        {
+          "id": "mat-1-q7",
+          "prompt": "Jika ²log 3 = p, maka ²log 12 dinyatakan dalam p adalah?",
+          "options": [
+            { "key": "A", "label": "p + 1" },
+            { "key": "B", "label": "p + 2" },
+            { "key": "C", "label": "2p" },
+            { "key": "D", "label": "p + 4" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 20,
+          "explanation": "²log 12 = ²log (4 × 3) = ²log 4 + ²log 3 = 2 + p."
+        },
+        {
+          "id": "mat-1-q8",
+          "prompt": "Akar persamaan 2^(2x) - 6(2^x) + 8 = 0 adalah x1 dan x2. Nilai x1 + x2 adalah?",
+          "options": [
+            { "key": "A", "label": "2" },
+            { "key": "B", "label": "3" },
+            { "key": "C", "label": "4" },
+            { "key": "D", "label": "6" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 22,
+          "explanation": "Misal u = 2^x: u^2 - 6u + 8 = 0 -> (u - 2)(u - 4) = 0 -> u = 2 (x=1) atau u = 4 (x=2). Jadi 1 + 2 = 3."
+        },
+        {
+          "id": "mat-1-q9",
+          "prompt": "Nilai dari ⁵log 100 - ⁵log 4 adalah?",
+          "options": [
+            { "key": "A", "label": "1" },
+            { "key": "B", "label": "2" },
+            { "key": "C", "label": "4" },
+            { "key": "D", "label": "5" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "⁵log (100 / 4) = ⁵log 25 = 2."
+        },
+        {
+          "id": "mat-1-q10",
+          "prompt": "Bentuk pangkat dari √(8^3) dengan basis 2 adalah?",
+          "options": [
+            { "key": "A", "label": "2^(9/2)" },
+            { "key": "B", "label": "2^(3/2)" },
+            { "key": "C", "label": "2^6" },
+            { "key": "D", "label": "2^(5/2)" }
+          ],
+          "correctKey": "A",
+          "timeLimitSec": 18,
+          "explanation": "8 = 2^3, maka √(8^3) = (2^(3×3))^(1/2) = 2^(9/2)."
+        }
+      ]
+    },
+    {
+      "id": "bio-bab-1",
+      "subject": "Biologi",
+      "chapterBadge": "Bab 1",
+      "title": "Sel dan organel",
+      "totalQuestions": 10,
+      "completedQuestions": 4,
+      "statusLabel": "lanjutkan 4/10",
+      "difficulty": "Dasar",
+      "questions": [
+        {
+          "id": "bio-1-q1",
+          "prompt": "Organel sel yang berfungsi sebagai pusat respirasi sel untuk menghasilkan ATP adalah?",
+          "options": [
+            { "key": "A", "label": "Nukleus" },
+            { "key": "B", "label": "Mitokondria" },
+            { "key": "C", "label": "Ribosom" },
+            { "key": "D", "label": "Lisosom" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 15,
+          "explanation": "Mitokondria adalah organel tempat berlangsungnya respirasi aerob, menghasilkan ATP melalui siklus Krebs dan rantai transpor elektron."
+        },
+        {
+          "id": "bio-1-q2",
+          "prompt": "Perbedaan utama sel prokariotik dan eukariotik terletak pada ada tidaknya?",
+          "options": [
+            { "key": "A", "label": "Dinding sel" },
+            { "key": "B", "label": "Membran plasma" },
+            { "key": "C", "label": "Membran inti (nukleus)" },
+            { "key": "D", "label": "Ribosom" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 16,
+          "explanation": "Sel prokariotik tidak memiliki membran inti sehingga materi genetiknya berada langsung di sitoplasma, sedangkan sel eukariotik memiliki inti bermembran."
+        },
+        {
+          "id": "bio-1-q3",
+          "prompt": "Organel yang berfungsi mensintesis protein dan ditemukan menempel di membran retikulum endoplasma kasar adalah?",
+          "options": [
+            { "key": "A", "label": "Aparatus Golgi" },
+            { "key": "B", "label": "Lisosom" },
+            { "key": "C", "label": "Ribosom" },
+            { "key": "D", "label": "Vakuola" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 14,
+          "explanation": "Ribosom adalah organel kecil yang bertanggung jawab dalam sintesis protein. Ribosom yang menempel di RE kasar mensintesis protein untuk diekspor."
+        },
+        {
+          "id": "bio-1-q4",
+          "prompt": "Proses perpindahan molekul air dari larutan hipotonik ke larutan hipertonik melalui membran semipermeabel disebut?",
+          "options": [
+            { "key": "A", "label": "Difusi" },
+            { "key": "B", "label": "Transpor aktif" },
+            { "key": "C", "label": "Osmosis" },
+            { "key": "D", "label": "Endositosis" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 15,
+          "explanation": "Osmosis adalah difusi khusus molekul air dari konsentrasi rendah (hipotonik) ke konsentrasi tinggi (hipertonik) melalui membran semipermeabel."
+        },
+        {
+          "id": "bio-1-q5",
+          "prompt": "Aparatus Golgi berperan utama dalam?",
+          "options": [
+            { "key": "A", "label": "Sintesis ATP" },
+            { "key": "B", "label": "Modifikasi dan pengemasan protein" },
+            { "key": "C", "label": "Pencernaan intraseluler" },
+            { "key": "D", "label": "Replikasi DNA" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 16,
+          "explanation": "Aparatus Golgi memodifikasi, mengelompokkan, dan mengemas protein serta lipid yang akan dikirim ke berbagai tujuan di dalam atau luar sel."
+        },
+        {
+          "id": "bio-1-q6",
+          "prompt": "Organel yang mengandung enzim hidrolitik untuk mencerna makromolekul dan organel yang rusak adalah?",
+          "options": [
+            { "key": "A", "label": "Peroksisom" },
+            { "key": "B", "label": "Mitokondria" },
+            { "key": "C", "label": "Lisosom" },
+            { "key": "D", "label": "Kloroplas" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 15,
+          "explanation": "Lisosom mengandung enzim hidrolase asam yang mampu mencerna protein, lipid, karbohidrat, dan asam nukleat dalam suasana asam (pH ~5)."
+        },
+        {
+          "id": "bio-1-q7",
+          "prompt": "Zat yang terdapat di antara membran plasma dan inti sel, tempat berlangsungnya banyak reaksi metabolisme, disebut?",
+          "options": [
+            { "key": "A", "label": "Nukloplasma" },
+            { "key": "B", "label": "Sitoplasma" },
+            { "key": "C", "label": "Matriks mitokondria" },
+            { "key": "D", "label": "Stroma kloroplas" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 14,
+          "explanation": "Sitoplasma adalah cairan kental yang mengisi ruang antara membran plasma dan inti sel, mengandung organel-organel dan sebagai tempat reaksi metabolisme."
+        },
+        {
+          "id": "bio-1-q8",
+          "prompt": "Transpor aktif berbeda dari difusi karena memerlukan?",
+          "options": [
+            { "key": "A", "label": "Gradien konsentrasi" },
+            { "key": "B", "label": "Membran semipermeabel" },
+            { "key": "C", "label": "Energi (ATP)" },
+            { "key": "D", "label": "Molekul air" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 15,
+          "explanation": "Transpor aktif memindahkan zat melawan gradien konsentrasi (dari rendah ke tinggi), sehingga membutuhkan energi dalam bentuk ATP."
+        },
+        {
+          "id": "bio-1-q9",
+          "prompt": "Membran sel tersusun dari komponen utama berupa?",
+          "options": [
+            { "key": "A", "label": "Protein dan glukosa" },
+            { "key": "B", "label": "Fosfolipid bilayer dan protein" },
+            { "key": "C", "label": "Selulosa dan pektin" },
+            { "key": "D", "label": "Kolesterol dan asam lemak bebas" }
+          ],
+          "correctKey": "B",
+          "timeLimitSec": 15,
+          "explanation": "Membran sel (plasmalemma) tersusun dari dua lapisan fosfolipid (bilayer) yang diselang-seling protein membran, sesuai model mosaik cair."
+        },
+        {
+          "id": "bio-1-q10",
+          "prompt": "Kromosom yang membawa informasi genetik terletak di dalam?",
+          "options": [
+            { "key": "A", "label": "Sitoplasma" },
+            { "key": "B", "label": "Mitokondria" },
+            { "key": "C", "label": "Nukleus (inti sel)" },
+            { "key": "D", "label": "Ribosom" }
+          ],
+          "correctKey": "C",
+          "timeLimitSec": 14,
+          "explanation": "Kromosom, yang merupakan bentuk padat DNA, tersimpan di dalam nukleus (inti sel) yang dibungkus membran inti."
+        }
+      ]
+    }
+  ]
+}
