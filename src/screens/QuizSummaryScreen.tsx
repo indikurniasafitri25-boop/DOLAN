@@ -102,7 +102,7 @@ export function QuizSummaryScreen({
             >
               <Crown className="w-5 h-5 text-[#FBBF24] fill-[#FBBF24] mb-1" />
               <div
-                className="w-13 h-13 w-12 h-12 rounded-full border-2 border-[#FBBF24] flex items-center justify-center font-display font-extrabold text-sm text-[#0F1A3D] shadow-[0_0_20px_rgba(251,191,36,0.45)]"
+                className="w-12 h-12 rounded-full border-2 border-[#FBBF24] flex items-center justify-center font-display font-extrabold text-sm text-[#0F1A3D] shadow-[0_0_20px_rgba(251,191,36,0.45)]"
                 style={{ backgroundColor: first.isUser ? '#FBBF24' : first.avatarColor }}
               >
                 {first.initials}

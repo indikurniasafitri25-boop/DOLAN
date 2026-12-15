@@ -34,7 +34,7 @@ export function BottomNav({ activeScreen, onNavigate }: BottomNavProps) {
             className={`min-h-[44px] min-w-[64px] px-2.5 py-1 rounded-2xl flex flex-col items-center justify-center gap-0.5 transition-colors ${
               isActive
                 ? 'text-[#2563EB] bg-blue-50/80'
-                : 'text-slate-500 hover:text-[#0F1A3D] hover:bg-slate-50'
+                : 'text-slate-600 hover:text-[#0F1A3D] hover:bg-slate-50'
             }`}
           >
             <Icon className="w-5 h-5" strokeWidth={isActive ? 2.4 : 1.9} />

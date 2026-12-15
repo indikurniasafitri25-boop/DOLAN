@@ -16,7 +16,13 @@ export function CircularTimer({ timeLeft, totalTime, variant = 'arena' }: Circul
   const strokeDashoffset = circumference * (1 - ratio);
   const isUrgent = timeLeft <= 5;
 
-  const strokeColor = isUrgent ? tokens.colors.wrong : tokens.colors.cyan;
+  const strokeColor = isUrgent
+    ? variant === 'arena'
+      ? tokens.colors.wrong
+      : '#E11D48'
+    : variant === 'arena'
+    ? tokens.colors.cyan
+    : tokens.colors.primary;
   const trackColor =
     variant === 'arena' ? 'rgba(148, 163, 184, 0.2)' : 'rgba(37, 99, 235, 0.14)';
 
@@ -52,7 +58,9 @@ export function CircularTimer({ timeLeft, totalTime, variant = 'arena' }: Circul
       <span
         className={`absolute font-mono text-xs font-extrabold ${
           isUrgent
-            ? 'text-[#FB7185]'
+            ? variant === 'arena'
+              ? 'text-[#FB7185]'
+              : 'text-rose-600'
             : variant === 'arena'
             ? 'text-white'
             : 'text-[#0F1A3D]'

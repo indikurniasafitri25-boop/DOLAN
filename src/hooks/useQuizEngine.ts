@@ -33,12 +33,18 @@ export function useQuizEngine() {
   const [lastOutcome, setLastOutcome] = useState<AnswerOutcome | null>(null);
   const [isTimerPaused, setIsTimerPaused] = useState(false);
   const [peers, setPeers] = useState<StudentParticipant[]>([]);
+  const [peersSnapshot, setPeersSnapshot] = useState<StudentParticipant[] | null>(null);
 
   const currentQuestion = session?.chapter.questions[currentIndex] ?? null;
 
   // Inisialisasi sesi kuis baru
   const startSession = useCallback((config: QuizSessionConfig) => {
     const firstTime = config.chapter.questions[0]?.timeLimitSec ?? 18;
+    const initialPeers = classmates.map((c) => ({
+      ...c,
+      points: 0,
+      streak: 0,
+    }));
     setSession(config);
     setCurrentIndex(0);
     setTimeLeft(firstTime);
@@ -52,36 +58,35 @@ export function useQuizEngine() {
     setIsTimerPaused(false);
 
     // Siapkan peserta simulasi mulai dari 0 poin agar naik bertahap tiap soal
-    setPeers(
-      classmates.map((c) => ({
-        ...c,
-        points: 0,
-        streak: 0,
-      }))
-    );
+    setPeers(initialPeers);
+    setPeersSnapshot(initialPeers);
   }, []);
 
   // Simulasikan poin teman sekelas tiap soal agar peringkat berubah secara real-time
-  const advancePeerScores = useCallback((questionIndex: number) => {
-    setPeers((prev) =>
-      prev.map((peer, idx) => {
-        // Faktor deterministik ringan + variasi agar terasa dinamis tiap soal
-        const seed = (questionIndex * 7 + idx * 13) % 10;
-        const getsRight = seed < (idx < 2 ? 8 : 6);
-        if (!getsRight) {
-          return { ...peer, streak: 0 };
-        }
-        const peerSpeed = 18 + ((idx * 11 + questionIndex * 5) % 30);
-        const nextStreak = peer.streak + 1;
-        const peerStreakBonus = nextStreak >= 2 ? Math.min((nextStreak - 1) * 10, 30) : 0;
-        return {
-          ...peer,
-          points: peer.points + 100 + peerSpeed + peerStreakBonus,
-          streak: nextStreak,
-        };
-      })
-    );
-  }, []);
+  const advancePeerScores = useCallback(
+    (questionIndex: number) => {
+      setPeersSnapshot(peers);
+      setPeers((prev) =>
+        prev.map((peer, idx) => {
+          // Faktor deterministik ringan + variasi agar terasa dinamis tiap soal
+          const seed = (questionIndex * 7 + idx * 13) % 10;
+          const getsRight = seed < (idx < 2 ? 8 : 6);
+          if (!getsRight) {
+            return { ...peer, streak: 0 };
+          }
+          const peerSpeed = 18 + ((idx * 11 + questionIndex * 5) % 30);
+          const nextStreak = peer.streak + 1;
+          const peerStreakBonus = nextStreak >= 2 ? Math.min((nextStreak - 1) * 10, 30) : 0;
+          return {
+            ...peer,
+            points: peer.points + 100 + peerSpeed + peerStreakBonus,
+            streak: nextStreak,
+          };
+        })
+      );
+    },
+    [peers]
+  );
 
   // Hitung jawaban siswa
   const submitAnswer = useCallback(
@@ -184,18 +189,29 @@ export function useQuizEngine() {
   // Simulasi "Kembali ke soal (simulasi)" dari layar hasil
   const replayCurrentQuestion = useCallback(() => {
     if (!currentQuestion) return;
-    // Kembalikan poin & streak sebelum soal ini dijawab agar simulasi adil
+    // Kembalikan poin, streak, dan skor teman sebelum soal ini dijawab agar simulasi adil
     if (lastOutcome && lastOutcome.questionIndex === currentIndex) {
+      const remainingOutcomes = outcomes.filter((o) => o.questionIndex !== currentIndex);
+      const prevOutcome = remainingOutcomes.find((o) => o.questionIndex === currentIndex - 1);
+      const restoredBestStreak = remainingOutcomes.reduce(
+        (max, o) => Math.max(max, o.currentStreak),
+        0
+      );
+
       setTotalPoints((prev) => Math.max(0, prev - lastOutcome.earnedPoints));
-      const prevOutcome = outcomes.find((o) => o.questionIndex === currentIndex - 1);
       setStreak(prevOutcome?.currentStreak ?? 0);
-      setOutcomes((prev) => prev.filter((o) => o.questionIndex !== currentIndex));
+      setBestStreak(restoredBestStreak);
+      setOutcomes(remainingOutcomes);
+      setLastOutcome(null);
+      if (peersSnapshot) {
+        setPeers(peersSnapshot);
+      }
     }
     setTimeLeft(currentQuestion.timeLimitSec);
     setIsLocked(false);
     setSelectedKey(null);
     setIsTimerPaused(false);
-  }, [currentIndex, currentQuestion, lastOutcome, outcomes]);
+  }, [currentIndex, currentQuestion, lastOutcome, outcomes, peersSnapshot]);
 
   // Gabungkan siswa saat ini dengan daftar peserta simulasi untuk papan peringkat
   const leaderboard = useMemo<StudentParticipant[]>(() => {

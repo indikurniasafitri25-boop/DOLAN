@@ -5,10 +5,10 @@ import { useEffect, useRef, useState } from 'react';
  */
 export function useCountUp(target: number, durationMs = 600): number {
   const [displayValue, setDisplayValue] = useState(target);
-  const previousRef = useRef(target);
+  const currentRef = useRef(target);
 
   useEffect(() => {
-    const startValue = previousRef.current;
+    const startValue = currentRef.current;
     if (startValue === target) {
       setDisplayValue(target);
       return;
@@ -23,12 +23,13 @@ export function useCountUp(target: number, durationMs = 600): number {
       // Ease-out cubic
       const eased = 1 - Math.pow(1 - progress, 3);
       const next = Math.round(startValue + (target - startValue) * eased);
+      currentRef.current = next;
       setDisplayValue(next);
 
       if (progress < 1) {
         frameId = requestAnimationFrame(step);
       } else {
-        previousRef.current = target;
+        currentRef.current = target;
       }
     };
 

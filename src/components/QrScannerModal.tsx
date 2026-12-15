@@ -20,6 +20,7 @@ export function QrScannerModal({ isOpen, onClose, onDetected }: QrScannerModalPr
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
+          onClick={onClose}
           className="absolute inset-0 z-50 bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-5"
           role="dialog"
           aria-modal="true"
@@ -29,6 +30,7 @@ export function QrScannerModal({ isOpen, onClose, onDetected }: QrScannerModalPr
             initial={{ scale: 0.94, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0.94, opacity: 0 }}
+            onClick={(e) => e.stopPropagation()}
             className="w-full arena-card rounded-3xl p-5 text-white space-y-4"
           >
             <div className="flex items-center justify-between">
@@ -40,7 +42,7 @@ export function QrScannerModal({ isOpen, onClose, onDetected }: QrScannerModalPr
                 type="button"
                 onClick={onClose}
                 aria-label="Tutup pemindai QR"
-                className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors"
+                className="w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors"
               >
                 <X className="w-5 h-5" />
               </button>

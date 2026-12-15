@@ -96,11 +96,11 @@ export function LeaderboardTabScreen({ profile, classmates }: LeaderboardTabScre
                   <div className="font-display font-bold text-sm text-[#0F1A3D]">
                     {student.name}
                   </div>
-                  <div className="text-[11px] text-slate-500 flex items-center gap-2">
+                  <div className="text-[11px] text-slate-600 flex items-center gap-2">
                     <span>Akurasi {student.accuracy}%</span>
                     {student.streak > 0 && (
-                      <span className="inline-flex items-center gap-0.5 text-orange-600 font-semibold">
-                        <Flame className="w-3 h-3 fill-orange-500 text-orange-500" />
+                      <span className="inline-flex items-center gap-0.5 text-orange-700 font-semibold">
+                        <Flame className="w-3 h-3 fill-orange-600 text-orange-600" />
                         {student.streak}
                       </span>
                     )}
@@ -110,7 +110,7 @@ export function LeaderboardTabScreen({ profile, classmates }: LeaderboardTabScre
 
               <div className="font-display font-extrabold text-sm text-[#0F1A3D]">
                 {student.points}
-                <span className="text-[10px] font-medium text-slate-500 ml-1">poin</span>
+                <span className="text-[10px] font-medium text-slate-600 ml-1">poin</span>
               </div>
             </div>
           );

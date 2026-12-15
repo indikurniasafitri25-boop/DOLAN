@@ -25,6 +25,7 @@ export function NotificationModal({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
+          onClick={onClose}
           className="absolute inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end justify-center"
           role="dialog"
           aria-modal="true"
@@ -35,6 +36,7 @@ export function NotificationModal({
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 120, opacity: 0 }}
             transition={{ duration: 0.25 }}
+            onClick={(e) => e.stopPropagation()}
             className="w-full bg-white rounded-t-3xl p-5 shadow-2xl space-y-4 max-h-[75%] flex flex-col"
           >
             <div className="flex items-center justify-between">
@@ -46,7 +48,7 @@ export function NotificationModal({
                 <button
                   type="button"
                   onClick={onMarkAllRead}
-                  className="min-h-[40px] px-2.5 text-xs font-semibold text-[#2563EB] hover:bg-blue-50 rounded-xl inline-flex items-center gap-1"
+                  className="min-h-[44px] px-2.5 text-xs font-semibold text-[#2563EB] hover:bg-blue-50 rounded-xl inline-flex items-center gap-1"
                 >
                   <CheckCheck className="w-4 h-4" />
                   Tandai terbaca
@@ -55,7 +57,7 @@ export function NotificationModal({
                   type="button"
                   onClick={onClose}
                   aria-label="Tutup notifikasi"
-                  className="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"
+                  className="w-11 h-11 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"
                 >
                   <X className="w-5 h-5" />
                 </button>

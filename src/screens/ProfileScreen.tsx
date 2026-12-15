@@ -21,7 +21,7 @@ export function ProfileScreen({ profile, onReplaySplash }: ProfileScreenProps) {
           <h1 className="font-display font-extrabold text-lg text-[#0F1A3D]">
             {profile.name}
           </h1>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-slate-600">
             {profile.className} · {profile.school}
           </p>
           <span className="inline-flex items-center gap-1 mt-2 px-2.5 py-1 rounded-full bg-blue-50 text-[#2563EB] text-[11px] font-bold">
@@ -63,13 +63,13 @@ export function ProfileScreen({ profile, onReplaySplash }: ProfileScreenProps) {
         <div className="grid grid-cols-2 gap-2.5">
           <div className="p-3 rounded-2xl bg-blue-50/70 border border-blue-100">
             <p className="font-display font-bold text-xs text-[#0F1A3D]">Juara Kecepatan</p>
-            <p className="text-[11px] text-slate-500 mt-0.5">
+            <p className="text-[11px] text-slate-600 mt-0.5">
               Jawab benar di bawah 6 detik
             </p>
           </div>
           <div className="p-3 rounded-2xl bg-amber-50/80 border border-amber-100">
             <p className="font-display font-bold text-xs text-[#0F1A3D]">Api Beruntun</p>
-            <p className="text-[11px] text-slate-500 mt-0.5">
+            <p className="text-[11px] text-slate-600 mt-0.5">
               3+ jawaban benar berturut-turut
             </p>
           </div>
@@ -84,7 +84,7 @@ export function ProfileScreen({ profile, onReplaySplash }: ProfileScreenProps) {
             <h2 className="font-display font-extrabold text-sm text-[#0F1A3D]">
               DOLAN v1.0
             </h2>
-            <p className="text-xs text-slate-500">Digital Olah Logika Ajar Nusantara</p>
+            <p className="text-xs text-slate-600">Digital Olah Logika Ajar Nusantara</p>
           </div>
         </div>
         <div className="p-3 rounded-2xl bg-[#F4F7FF] flex items-start gap-2.5">

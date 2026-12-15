@@ -4,6 +4,7 @@ export type ScreenName =
   | 'splash'
   | 'home'
   | 'practice'
+  | 'runner'
   | 'leaderboardTab'
   | 'profile'
   | 'joinRoom'
@@ -29,7 +30,7 @@ export interface Question {
 
 export interface Chapter {
   id: string;
-  subject: 'Matematika' | 'Biologi';
+  subject: 'IPS' | 'Sejarah' | 'Geografi' | 'Sosiologi' | 'Ekonomi' | 'Matematika' | 'Biologi';
   chapterBadge: string;
   title: string;
   totalQuestions: number;

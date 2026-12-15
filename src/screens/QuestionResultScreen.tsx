@@ -61,7 +61,13 @@ export function QuestionResultScreen({
             Soal {questionIndex + 1} / {totalQuestions}
           </span>
           {outcome.currentStreak >= 2 && (
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-orange-500/20 border border-orange-400/40 text-xs font-bold text-[#FBBF24]">
+            <span
+              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full border text-xs font-bold ${
+                isArena
+                  ? 'bg-orange-500/20 border-orange-400/40 text-[#FBBF24]'
+                  : 'bg-orange-100 border-orange-300 text-orange-800'
+              }`}
+            >
               <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" />
               Streak {outcome.currentStreak}x
             </span>
@@ -136,7 +142,7 @@ export function QuestionResultScreen({
           >
             <span
               className={`text-xs font-medium ${
-                isArena ? 'text-slate-300' : 'text-slate-500'
+                isArena ? 'text-slate-300' : 'text-slate-600'
               }`}
             >
               Peringkat
@@ -155,12 +161,16 @@ export function QuestionResultScreen({
           >
             <span
               className={`text-xs font-medium ${
-                isArena ? 'text-slate-300' : 'text-slate-500'
+                isArena ? 'text-slate-300' : 'text-slate-600'
               }`}
             >
               Total poin
             </span>
-            <div className="font-display font-extrabold text-2xl text-[#FBBF24] mt-1">
+            <div
+              className={`font-display font-extrabold text-2xl mt-1 ${
+                isArena ? 'text-[#FBBF24]' : 'text-amber-700'
+              }`}
+            >
               {animatedTotal}
             </div>
           </div>
@@ -174,11 +184,13 @@ export function QuestionResultScreen({
               : 'bg-white border border-blue-100 shadow-blue-soft'
           }`}
         >
-          <div className="flex items-center gap-1.5 text-xs font-bold text-[#22D3EE]">
+          <div
+            className={`flex items-center gap-1.5 text-xs font-bold ${
+              isArena ? 'text-cyan-300' : 'text-[#2563EB]'
+            }`}
+          >
             <Sparkles className="w-3.5 h-3.5" />
-            <span className={isArena ? 'text-cyan-300' : 'text-[#2563EB]'}>
-              Pembahasan langkah demi langkah
-            </span>
+            <span>Pembahasan langkah demi langkah</span>
           </div>
           <p
             className={`text-xs leading-relaxed ${
@@ -194,7 +206,7 @@ export function QuestionResultScreen({
       <div className="relative z-10 pt-4 space-y-2.5">
         <p
           className={`text-center text-[11px] ${
-            isArena ? 'text-slate-300' : 'text-slate-500'
+            isArena ? 'text-slate-300' : 'text-slate-600'
           }`}
         >
           {isArena

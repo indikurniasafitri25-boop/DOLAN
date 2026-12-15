@@ -94,7 +94,11 @@ export function JoinRoomScreen({
       </div>
 
       {/* Form utama */}
-      <form onSubmit={handleSubmit} className="relative z-10 my-auto py-4 space-y-5">
+      <form
+        id="join-room-form"
+        onSubmit={handleSubmit}
+        className="relative z-10 my-auto py-4 space-y-5"
+      >
         <div className="flex flex-col items-center text-center">
           <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 shadow-[0_0_25px_rgba(99,102,241,0.5)] flex items-center justify-center font-display font-extrabold text-2xl">
             A
@@ -126,7 +130,7 @@ export function JoinRoomScreen({
               onChange={(e) => handleCodeChange(e.target.value)}
               placeholder="482 913"
               aria-label="Kode room 6 digit"
-              className="w-full bg-transparent text-center font-mono font-extrabold text-2xl tracking-[0.26em] text-[#FDBA74] placeholder:text-slate-600 focus:outline-none"
+              className="w-full bg-transparent text-center font-mono font-extrabold text-2xl tracking-[0.26em] text-[#FDBA74] placeholder:text-slate-400 focus:outline-none"
             />
           </div>
         </div>
@@ -147,7 +151,7 @@ export function JoinRoomScreen({
                 if (errorMsg) setErrorMsg(null);
               }}
               placeholder="Contoh: Rara"
-              className="w-full bg-transparent text-sm font-medium text-white placeholder:text-slate-500 focus:outline-none"
+              className="w-full bg-transparent text-sm font-medium text-white placeholder:text-slate-400 focus:outline-none"
             />
           </div>
         </div>
@@ -179,8 +183,8 @@ export function JoinRoomScreen({
       {/* Tombol CTA Masuk Arena */}
       <div className="relative z-10 pt-2">
         <button
-          type="button"
-          onClick={handleSubmit}
+          type="submit"
+          form="join-room-form"
           className="w-full min-h-[52px] rounded-2xl bg-[#F97316] hover:bg-orange-500 text-white font-display font-extrabold text-sm shadow-orange-glow active:scale-[0.98] transition-all"
         >
           Masuk arena

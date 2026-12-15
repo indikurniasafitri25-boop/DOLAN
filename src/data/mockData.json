@@ -15,7 +15,7 @@
     {
       "id": "notif-1",
       "title": "ASALink Arena Live!",
-      "message": "Bu Sari membuka room 482 913 untuk Speed Clash Matematika · Bab 3.",
+      "message": "Bu Sari membuka room 482 913 untuk Speed Clash IPS · Sejarah & Geografi.",
       "timeAgo": "Baru saja",
       "unread": true
     },
@@ -37,7 +37,7 @@
   "arenaRooms": [
     {
       "code": "482913",
-      "title": "Speed Clash Matematika · Bab 3",
+      "title": "Speed Clash IPS · Sejarah & Geografi",
       "chapterId": "mat-bab-3",
       "teacherName": "Bu Sari",
       "joinedCount": 18,
@@ -127,143 +127,143 @@
   "chapters": [
     {
       "id": "mat-bab-3",
-      "subject": "Matematika",
-      "chapterBadge": "Bab 3",
-      "title": "Barisan dan deret",
+      "subject": "IPS",
+      "chapterBadge": "IPS 1",
+      "title": "Sejarah & Geografi Nusantara",
       "totalQuestions": 10,
       "completedQuestions": 6,
       "statusLabel": "lanjutkan 6/10",
       "difficulty": "Menengah",
       "questions": [
         {
-          "id": "mat-3-q1",
-          "prompt": "Diketahui barisan aritmetika 5, 9, 13, 17, ... Suku ke-8 barisan tersebut adalah?",
+          "id": "ips-1-q1",
+          "prompt": "Kerajaan Hindu tertua di Indonesia yang dibuktikan dengan prasasti Yupa berada di?",
           "options": [
-            { "key": "A", "label": "29" },
-            { "key": "B", "label": "33" },
-            { "key": "C", "label": "37" },
-            { "key": "D", "label": "31" }
+            { "key": "A", "label": "Tarumanegara" },
+            { "key": "B", "label": "Kutai" },
+            { "key": "C", "label": "Majapahit" },
+            { "key": "D", "label": "Sriwijaya" }
           ],
           "correctKey": "B",
           "timeLimitSec": 18,
-          "explanation": "Suku pertama a = 5 dan beda b = 9 - 5 = 4. Maka U8 = a + 7b = 5 + 7(4) = 5 + 28 = 33."
+          "explanation": "Kerajaan Kutai di Kalimantan Timur (abad ke-4 M) merupakan kerajaan Hindu tertua di Indonesia dengan bukti 7 buah prasasti Yupa."
         },
         {
-          "id": "mat-3-q2",
-          "prompt": "Rasio dari barisan geometri 3, 6, 12, 24, ... adalah?",
+          "id": "ips-1-q2",
+          "prompt": "Organisasi pergerakan nasional pertama yang berdiri pada 20 Mei 1908 adalah?",
           "options": [
-            { "key": "A", "label": "2" },
-            { "key": "B", "label": "3" },
-            { "key": "C", "label": "4" },
-            { "key": "D", "label": "6" }
+            { "key": "A", "label": "Budi Utomo" },
+            { "key": "B", "label": "Sarekat Islam" },
+            { "key": "C", "label": "Indische Partij" },
+            { "key": "D", "label": "Perhimpunan Indonesia" }
           ],
           "correctKey": "A",
           "timeLimitSec": 15,
-          "explanation": "Rasio barisan geometri diperoleh dari r = U2 / U1 = 6 / 3 = 2."
+          "explanation": "Budi Utomo didirikan oleh dr. Sutomo dan mahasiswa STOVIA pada 20 Mei 1908, yang diperingati sebagai Hari Kebangkitan Nasional."
         },
         {
-          "id": "mat-3-q3",
-          "prompt": "Jumlah 10 suku pertama deret 2 + 4 + 6 + ... adalah?",
+          "id": "ips-1-q3",
+          "prompt": "Lapisan atmosfer tempat terjadinya fenomena cuaca seperti hujan, angin, dan awan adalah?",
           "options": [
-            { "key": "A", "label": "100" },
-            { "key": "B", "label": "110" },
-            { "key": "C", "label": "120" },
-            { "key": "D", "label": "90" }
+            { "key": "A", "label": "Stratosfer" },
+            { "key": "B", "label": "Troposfer" },
+            { "key": "C", "label": "Mesosfer" },
+            { "key": "D", "label": "Termosfer" }
           ],
           "correctKey": "B",
           "timeLimitSec": 18,
-          "explanation": "S10 = 10/2 × (2 × 2 + 9 × 2) = 5 × (4 + 18) = 5 × 22 = 110."
+          "explanation": "Troposfer merupakan lapisan atmosfer terbawah (0–12 km) tempat seluruh peristiwa cuaca dan iklim berlangsung."
         },
         {
-          "id": "mat-3-q4",
-          "prompt": "Suku ke-5 dari barisan geometri dengan a = 2 dan rasio r = 3 adalah?",
+          "id": "ips-1-q4",
+          "prompt": "Konferensi Asia-Afrika tahun 1955 yang melahirkan Dasasila Bandung diselenggarakan di?",
           "options": [
-            { "key": "A", "label": "54" },
-            { "key": "B", "label": "108" },
-            { "key": "C", "label": "162" },
-            { "key": "D", "label": "486" }
+            { "key": "A", "label": "Jakarta" },
+            { "key": "B", "label": "Surabaya" },
+            { "key": "C", "label": "Bandung" },
+            { "key": "D", "label": "Yogyakarta" }
           ],
           "correctKey": "C",
           "timeLimitSec": 18,
-          "explanation": "Un = a × r^(n-1). Untuk n = 5: U5 = 2 × 3^4 = 2 × 81 = 162."
+          "explanation": "Konferensi Asia-Afrika berlangsung pada 18–24 April 1955 di Gedung Merdeka, Bandung."
         },
         {
-          "id": "mat-3-q5",
-          "prompt": "Suatu barisan aritmetika memiliki U3 = 11 dan U7 = 23. Beda barisan itu adalah?",
+          "id": "ips-1-q5",
+          "prompt": "Garis khayal yang memisahkan fauna tipe Asiatis dan Peralihan di Indonesia adalah?",
           "options": [
-            { "key": "A", "label": "2" },
-            { "key": "B", "label": "3" },
-            { "key": "C", "label": "4" },
-            { "key": "D", "label": "5" }
+            { "key": "A", "label": "Garis Weber" },
+            { "key": "B", "label": "Garis Wallace" },
+            { "key": "C", "label": "Garis Lydekker" },
+            { "key": "D", "label": "Garis Khatulistiwa" }
           ],
           "correctKey": "B",
           "timeLimitSec": 20,
-          "explanation": "b = (U7 - U3) / (7 - 3) = (23 - 11) / 4 = 12 / 4 = 3."
+          "explanation": "Garis Wallace membatasi persebaran fauna Asiatis (Sumatra, Jawa, Kalimantan) dengan fauna Peralihan (Sulawesi dan Nusa Tenggara)."
         },
         {
-          "id": "mat-3-q6",
-          "prompt": "Jumlah deret geometri tak hingga 8 + 4 + 2 + 1 + ... adalah?",
+          "id": "ips-1-q6",
+          "prompt": "Syarat utama terjadinya interaksi sosial menurut Soerjono Soekanto adalah kontak sosial dan?",
           "options": [
-            { "key": "A", "label": "12" },
-            { "key": "B", "label": "14" },
-            { "key": "C", "label": "16" },
-            { "key": "D", "label": "20" }
+            { "key": "A", "label": "Konflik" },
+            { "key": "B", "label": "Persaingan" },
+            { "key": "C", "label": "Komunikasi" },
+            { "key": "D", "label": "Akulturasi" }
           ],
           "correctKey": "C",
           "timeLimitSec": 18,
-          "explanation": "Dengan a = 8 dan r = 4/8 = 1/2, maka S∞ = a / (1 - r) = 8 / (1 - 1/2) = 8 / (1/2) = 16."
+          "explanation": "Interaksi sosial baru dapat berlangsung apabila memenuhi dua syarat utama, yaitu kontak sosial dan komunikasi."
         },
         {
-          "id": "mat-3-q7",
-          "prompt": "Jika x, 12, 18 merupakan tiga suku berurutan barisan aritmetika, nilai x adalah?",
+          "id": "ips-1-q7",
+          "prompt": "Lembaga yang berwenang menjaga stabilitas nilai rupiah di Indonesia adalah?",
           "options": [
-            { "key": "A", "label": "4" },
-            { "key": "B", "label": "6" },
-            { "key": "C", "label": "8" },
-            { "key": "D", "label": "9" }
+            { "key": "A", "label": "Otoritas Jasa Keuangan" },
+            { "key": "B", "label": "Bank Indonesia" },
+            { "key": "C", "label": "Kementerian Perdagangan" },
+            { "key": "D", "label": "Bappenas" }
           ],
           "correctKey": "B",
           "timeLimitSec": 16,
-          "explanation": "Beda b = 18 - 12 = 6. Maka x = 12 - b = 12 - 6 = 6."
+          "explanation": "Bank Indonesia (BI) adalah bank sentral yang bertugas mengatur kebijakan moneter dan menjaga kestabilan nilai rupiah."
         },
         {
-          "id": "mat-3-q8",
-          "prompt": "Jumlah 5 suku pertama deret geometri 1 + 2 + 4 + 8 + ... adalah?",
+          "id": "ips-1-q8",
+          "prompt": "Kenaikan harga barang dan jasa secara umum dan terus-menerus disebut?",
           "options": [
-            { "key": "A", "label": "30" },
-            { "key": "B", "label": "31" },
-            { "key": "C", "label": "32" },
-            { "key": "D", "label": "63" }
+            { "key": "A", "label": "Deflasi" },
+            { "key": "B", "label": "Inflasi" },
+            { "key": "C", "label": "Devaluasi" },
+            { "key": "D", "label": "Resesi" }
           ],
           "correctKey": "B",
           "timeLimitSec": 18,
-          "explanation": "S5 = a(r^5 - 1) / (r - 1) = 1(2^5 - 1) / (2 - 1) = 32 - 1 = 31."
+          "explanation": "Inflasi adalah kecenderungan meningkatnya harga barang dan jasa secara umum serta terus-menerus dalam periode tertentu."
         },
         {
-          "id": "mat-3-q9",
-          "prompt": "Sebuah gedung pertunjukan memiliki 12 kursi di baris pertama, lalu bertambah 3 kursi tiap baris di belakangnya. Banyak kursi pada baris ke-6 adalah?",
+          "id": "ips-1-q9",
+          "prompt": "Perubahan status sosial seseorang ke tingkat yang lebih tinggi disebut mobilitas?",
           "options": [
-            { "key": "A", "label": "24" },
-            { "key": "B", "label": "27" },
-            { "key": "C", "label": "30" },
-            { "key": "D", "label": "21" }
+            { "key": "A", "label": "Horizontal" },
+            { "key": "B", "label": "Vertikal naik" },
+            { "key": "C", "label": "Lateral" },
+            { "key": "D", "label": "Antargenerasi" }
           ],
           "correctKey": "B",
           "timeLimitSec": 20,
-          "explanation": "U6 = a + 5b = 12 + 5(3) = 12 + 15 = 27 kursi."
+          "explanation": "Mobilitas vertikal naik (social climbing) terjadi saat status sosial individu meningkat ke lapisan yang lebih tinggi."
         },
         {
-          "id": "mat-3-q10",
-          "prompt": "Diketahui rumus suku ke-n suatu barisan adalah Un = 3n - 2. Nilai U12 - U4 adalah?",
+          "id": "ips-1-q10",
+          "prompt": "Skala peta 1 : 100.000 berarti setiap 1 cm di peta mewakili jarak sebenarnya sebesar?",
           "options": [
-            { "key": "A", "label": "20" },
-            { "key": "B", "label": "22" },
-            { "key": "C", "label": "24" },
-            { "key": "D", "label": "26" }
+            { "key": "A", "label": "100 meter" },
+            { "key": "B", "label": "10 km" },
+            { "key": "C", "label": "1 km" },
+            { "key": "D", "label": "100 km" }
           ],
           "correctKey": "C",
           "timeLimitSec": 18,
-          "explanation": "U12 = 3(12) - 2 = 34 dan U4 = 3(4) - 2 = 10. Selisihnya = 34 - 10 = 24."
+          "explanation": "100.000 cm sama dengan 1.000 meter atau 1 kilometer di permukaan bumi."
         }
       ]
     },
